@@ -219,7 +219,9 @@
       '[1] Limit Order Book & Market-Making Simulator · Python, algorithms',
       '[2] Missing-Person Detection System · computer vision, IEEE Xplore',
       '[3] E-commerce Web App · React, JavaScript',
-      'Scroll down for details, or trade on [1] at the top of the page.'
+      'Scroll down for details, or trade on [1] at the top of the page.',
+      'Code for [2] and [3]: github.com/KhishoreB',
+      'Paper for [2]: ieeexplore.ieee.org/document/10486474'
     ],
     skills: [
       'lang     Python  C++  C#  Java  SQL  JavaScript  TypeScript',
@@ -233,7 +235,8 @@
     ],
     contact: [
       'email     ' + EMAIL,
-      'linkedin  linkedin.com/in/khishore-b-566168224'
+      'linkedin  linkedin.com/in/khishore-b-566168224',
+      'github    github.com/KhishoreB'
     ],
     'sudo hire-me': hire,
     'hire-me': hire,

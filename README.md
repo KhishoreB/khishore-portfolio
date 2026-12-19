@@ -20,12 +20,14 @@ Edit a file here on GitHub (open it and click the pencil icon), or upload a new 
 | `tue-logo.png` | The TU/e logo on the location card |
 | `.nojekyll` | Tells GitHub Pages to serve the files exactly as they are |
 
-## Adding your GitHub and IEEE links
+## Links on the site
 
-In `index.html`, search for `[Add`. There are three hidden links: two for code on GitHub and one for the IEEE paper. For each one:
+The site links to the GitHub profile, the IEEE Xplore paper, and the code for the missing-person detection system and the e-commerce app.
 
-1. Replace `href="#projects"` with the real address.
-2. Replace the `[Add …]` text with the words to show, such as `See the code`.
+The limit order book simulator has no public code yet, so its code link is hidden. When you put it on GitHub, open `index.html` and search for `[Add GitHub link]`. Then:
+
+1. Replace `href="#projects"` with the repository's address.
+2. Replace `[Add GitHub link]` with `See the code`.
 3. Delete the word `hidden` at the end of that tag.
 
 ## Run it on your computer
