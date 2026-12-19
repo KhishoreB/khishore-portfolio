@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khishore B — Portfolio</title>
+<meta name="description" content="Khishore B — MSc Data Science & AI student at TU Eindhoven. Software engineer interested in reliable systems and quantitative trading technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#top" class="skip-link">Skip to content</a>
+<div id="boot" aria-hidden="true"><div id="boot-lines"></div><div class="boot-hint">click to skip</div></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
+<div style="width: 100%; min-height: 100vh; background: #07090D; color: #E8ECF2; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.6; overflow-x: hidden">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(7,9,13,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #1C2430">
+<nav aria-label="Main" style="max-width: 1160px; margin: 0 auto; padding: 8px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px">
+<a href="#top" style="font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 15px; color: #E8ECF2; text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 8px"><span style="color: var(--accent)">&gt;</span>khishore.b</a>
+<div style="display: flex; flex-wrap: wrap; gap: 0 22px; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<a class="nav-link" href="#about" style="color: #8B96A8; text-decoration: none; min-height: 44px; display: flex; align-items: center">/about</a>
+<a class="nav-link" href="#terminal" style="color: #8B96A8; text-decoration: none; min-height: 44px; display: flex; align-items: center">/terminal</a>
+<a class="nav-link" href="#projects" style="color: #8B96A8; text-decoration: none; min-height: 44px; display: flex; align-items: center">/projects</a>
+<a class="nav-link" href="#skills" style="color: #8B96A8; text-decoration: none; min-height: 44px; display: flex; align-items: center">/skills</a>
+<a class="nav-link" href="#experience" style="color: #8B96A8; text-decoration: none; min-height: 44px; display: flex; align-items: center">/experience</a>
+<a class="nav-link" href="#contact" style="color: var(--accent); text-decoration: none; min-height: 44px; display: flex; align-items: center">/contact</a>
+</div>
+</nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section style="position: relative; overflow: hidden">
+<canvas id="hero-3d" aria-hidden="true"></canvas>
+<div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 56px 32px 88px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px">
+
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 26px; container-type: inline-size">
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 6px 14px; border: 1px solid #1C2430; border-radius: 999px; background: #0D1219; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C3CBD8">
+<span class="kb-pulse" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block"></span>
+<span>Open to Summer 2027 internships</span>
+</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 120px); font-size: clamp(48px, 19cqi, 136px); line-height: 0.9; letter-spacing: -0.045em; white-space: nowrap">Khishore <span style="color: transparent; -webkit-text-stroke: 2px var(--accent)">B</span></h1>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: clamp(18px, 2vw, 24px); color: #E8ECF2"><span class="sr-only">I build reliable systems, automation, order matching engines and validated data.</span><span aria-hidden="true">I build </span><span id="role" style="color: var(--accent)"></span><span class="kb-caret" aria-hidden="true" style="color: var(--accent)">_</span></p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #A9B3C2; max-width: 560px">MSc Data Science &amp; AI student at TU Eindhoven with 2 years of shipping software at Cognizant. I care about code that is tested, validated and fast — the kind electronic markets run on.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px">
+<button type="button" class="kb-btn" data-copy-email style="min-height: 48px; padding: 0 22px; display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #07090D; border: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="9" height="9" rx="1.5"></rect><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"></path></svg>
+<span class="copy-label">Copy email</span>
+</button>
+<a class="kb-btn" href="https://www.linkedin.com/in/khishore-b-566168224" style="min-height: 48px; padding: 0 22px; display: inline-flex; align-items: center; background: #0D1219; color: #E8ECF2; border: 1px solid #2A3341; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px">LinkedIn</a>
+<a class="kb-btn" href="Khishore_B_CV.pdf" download style="min-height: 48px; padding: 0 22px; display: inline-flex; align-items: center; gap: 8px; background: #0D1219; color: #E8ECF2; border: 1px solid #2A3341; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"></path></svg>CV</a>
+<a class="kb-btn" href="#projects" style="min-height: 48px; padding: 0 18px; display: inline-flex; align-items: center; gap: 8px; color: #E8ECF2; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px">see work
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"></path></svg>
+</a>
+</div>
+</div>
+
+<!-- LIVE ORDER BOOK -->
+<div style="flex: 1 1 360px; max-width: 440px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 30px 80px rgba(0,0,0,0.5)">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid #1C2430; margin-bottom: 6px">
+<div style="display: flex; align-items: center; gap: 8px; font-weight: 700">
+<span class="kb-pulse" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: var(--accent); display: inline-block"></span>
+<span>LOB-SIM // LIVE</span>
+</div>
+<span style="color: #8B96A8; font-size: 11px">price-time priority</span>
+</div>
+<div style="display: flex; justify-content: space-between; color: #8B96A8; font-size: 11px; padding: 0 8px">
+<span>ASK PRICE</span><span>SIZE</span>
+</div>
+<div id="asks" style="display: flex; flex-direction: column; gap: 6px"></div>
+<div style="display: flex; justify-content: space-between; padding: 7px 8px; margin: 3px 0; border-top: 1px dashed #2A3341; border-bottom: 1px dashed #2A3341; color: #A9B3C2; font-size: 12px">
+<span>spread <span id="spread">0.02</span></span><span>mid <span id="mid">100.040</span></span>
+</div>
+<div id="bids" style="display: flex; flex-direction: column; gap: 6px"></div>
+<div style="display: flex; gap: 8px; margin-top: 12px">
+<button type="button" class="kb-btn" id="btn-buy" style="flex: 1 1 0; min-height: 44px; border: none; border-radius: 8px; background: #4F9DFF; color: #07090D; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px">BUY 500</button>
+<button type="button" class="kb-btn" id="btn-sell" style="flex: 1 1 0; min-height: 44px; border: none; border-radius: 8px; background: #FF8A3D; color: #07090D; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px">SELL 500</button>
+<button type="button" class="kb-btn" id="btn-reset" aria-label="Reset order book" style="flex: 0 0 44px; min-height: 44px; border: 1px solid #2A3341; border-radius: 8px; background: transparent; color: #A9B3C2; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"></path><path d="M2.5 2.5v3h3"></path></svg>
+</button>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 8px 4px; font-size: 12px; color: #8B96A8">
+<span>position <span id="pos" style="color: #E8ECF2">0</span></span>
+<span>P&amp;L (mid) <span id="pnl" style="color: #C3CBD8">+0.00</span></span>
+</div>
+<div aria-live="polite" style="display: flex; flex-direction: column; gap: 2px; padding: 8px; border-radius: 8px; background: #07090D; min-height: 96px; font-size: 11px" id="trades">
+</div>
+<div style="padding-top: 8px; color: #6F7A8C; font-size: 11px; line-height: 1.5">A toy version of my Limit Order Book &amp; Market-Making Simulator. Prices are simulated.</div>
+</div>
+
+</div>
+</section>
+
+<!-- SKILL TICKER -->
+<section aria-label="Tech stack" class="marquee-band">
+<div class="marquee" data-speed="-42"><div class="marquee-track" id="mq1"></div></div>
+<div class="marquee" data-speed="42"><div class="marquee-track" id="mq2"></div></div>
+<div class="marquee-hint" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4 1.5 8 5 12M11 4l3.5 4-3.5 4"></path></svg>drag or swipe to steer</div>
+</section>
+
+<!-- BENTO / ABOUT -->
+<section id="about" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 0">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 01 — inside the stack</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Engineer first. Data &amp; AI next.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<div class="kb-card tilt" style="flex: 2 1 540px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">about.md</span>
+<p style="margin: 0; font-size: 22px; line-height: 1.45; color: #E8ECF2; font-family: 'Space Grotesk', sans-serif; font-weight: 500">I spent 2 years making production software more reliable — automating tests, validating APIs and keeping data honest.</p>
+<p style="margin: 0; color: #A9B3C2">Now I'm doing an MSc in Data Science &amp; AI at TU/e, and pointing that same discipline at algorithmic problem-solving and quantitative trading technology.</p>
+</div>
+
+<div class="kb-card tilt" style="flex: 1 1 260px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">51.44°N · 5.47°E</span>
+<div>
+<img src="tue-logo.png" alt="TU/e — Eindhoven University of Technology" width="104" height="40" style="display: block; height: 40px; width: auto; margin-bottom: 18px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; line-height: 1.1">Eindhoven, NL</div>
+<div style="color: #A9B3C2; font-size: 15px">Studying at TU/e · from Chennai, India</div>
+</div>
+</div>
+
+<div class="kb-card tilt stat" style="flex: 1 1 260px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div class="stat-head"><span>test automation</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12.5 6 8.5l2.5 2.5L14 5.5"></path><path d="M10 5.5h4v4"></path></svg></div>
+<div class="stat-num"><span class="count" data-to="65">65</span><span class="stat-unit">%</span></div>
+<div class="stat-desc">less manual testing effort after I automated it with C# and Selenium at Cognizant</div>
+<div class="meter" role="img" aria-label="Manual effort: 100 before automation, 35 after">
+<div class="meter-row"><span>before</span><div class="meter-track"><div class="meter-fill" data-w="100" style="background: #3A4658"></div></div></div>
+<div class="meter-row"><span>after</span><div class="meter-track"><div class="meter-fill" data-w="35" style="background: var(--accent)"></div></div></div>
+</div>
+</div>
+
+<div class="kb-card tilt stat" style="flex: 1 1 260px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div class="stat-head"><span>industry experience</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"></circle><path d="M8 4.5V8l2.5 1.5"></path></svg></div>
+<div class="stat-num"><span class="count" data-to="2">2</span><span class="stat-unit">yrs</span></div>
+<div class="stat-desc">At Cognizant (Jul 2024 – Apr 2026): intern, then Programmer Analyst, shipping in Agile sprints</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto">
+<span class="mini-tag">SQL</span><span class="mini-tag">REST APIs</span><span class="mini-tag">Selenium</span><span class="mini-tag">Azure DevOps</span>
+</div>
+</div>
+
+<div class="kb-card tilt" style="flex: 2 1 540px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">status --now</span>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.3">Building a limit order book simulator in Python while studying at TU/e.</div>
+<div style="color: #A9B3C2; font-size: 15px">Looking for a Summer 2027 internship.</div>
+</div>
+<button type="button" class="kb-btn" data-copy-email style="min-height: 48px; padding: 0 20px; display: inline-flex; align-items: center; gap: 10px; background: transparent; color: var(--accent); border: 1px solid var(--accent); font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px; border-radius: 8px"><span class="copy-label">Copy email</span></button>
+</div>
+
+<div class="kb-card tilt" style="flex: 1 1 260px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">published</span>
+<div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; line-height: 1.1">IEEE Xplore</div>
+<div style="color: #A9B3C2; font-size: 15px">Paper on a computer-vision missing-person detection system</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TERMINAL -->
+<section id="terminal" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 0">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 02 — ask the terminal</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Skip the scrolling. Query me.</h2>
+</div>
+<div style="background: #0A0E14; border: 1px solid #1C2430; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.45)">
+<div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #1C2430; background: #0D1219">
+<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 50%; background: #2A3341; display: inline-block"></span>
+<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 50%; background: #2A3341; display: inline-block"></span>
+<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 50%; background: #2A3341; display: inline-block"></span>
+<span style="margin-left: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">visitor@khishore: ~</span>
+</div>
+<div aria-live="polite" id="term-out" style="padding: 20px 22px 0; display: flex; flex-direction: column; gap: 2px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.7">
+</div>
+<div id="term-prompt" style="display: flex; align-items: flex-start; gap: 10px; padding: 0 22px 16px; min-height: 200px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.7; cursor: text">
+<label for="kb-term" style="color: var(--accent); white-space: nowrap; padding-top: 2px">visitor@khishore:~$</label>
+<input id="kb-term" type="text" placeholder="type a command, e.g. help" autocomplete="off" spellcheck="false" style="flex: 1 1 auto; min-width: 0; min-height: 28px; padding: 0; line-height: 1.7; background: transparent; border: none; color: #E8ECF2; font-family: 'JetBrains Mono', monospace; font-size: 14px">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 22px 20px; border-top: 1px solid #1C2430" id="chips">
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 0">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 03 — selected work</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Things I've built.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<article class="kb-card tilt" style="flex: 1 1 100%; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 36px; display: flex; flex-wrap: wrap; gap: 28px 56px">
+<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">P/01 · featured</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.1; letter-spacing: -0.02em">Limit Order Book &amp; Market-Making Simulator</h3>
+<p style="margin: 0; color: #A9B3C2; font-size: 17px">An exchange-style matching engine with a strategy layer on top — built to understand how orders meet, and how a market maker manages inventory risk.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Python</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Algorithms</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Data structures</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Testing</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px">
+<a href="#top" style="min-height: 44px; display: inline-flex; align-items: center; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; color: var(--accent)">↑ play with the live demo</a>
+<a href="#projects" style="min-height: 44px; display: inline-flex; align-items: center; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; color: #E8ECF2" hidden>[Add GitHub link]</a>
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #07090D; border: 1px solid #1C2430; border-radius: 12px; padding: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); margin-bottom: 6px">scope</div>
+<div style="font-size: 15px; color: #C3CBD8">Price-time-priority matching for buy and sell orders, order cancellations, and best bid/ask tracking with efficient data structures.</div>
+</div>
+<div style="background: #07090D; border: 1px solid #1C2430; border-radius: 12px; padding: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); margin-bottom: 6px">evaluation</div>
+<div style="font-size: 15px; color: #C3CBD8">Simulated market-making strategies, trade execution, inventory risk and profit/loss analysis, with reproducible tests.</div>
+</div>
+</div>
+</article>
+
+<article class="kb-card tilt" style="flex: 1 1 400px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">P/02 · published research</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.01em">Missing-Person Detection System</h3>
+<p style="margin: 0; color: #A9B3C2">A browser-accessible prototype that detects faces in images and video, then sends email alerts with geospatial information. Published on IEEE Xplore.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Computer vision</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Haar cascade</span>
+</div>
+<a href="#projects" style="margin-top: auto; min-height: 44px; display: inline-flex; align-items: center; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; color: var(--accent)" hidden>[Add IEEE paper link]</a>
+</article>
+
+<article class="kb-card tilt" style="flex: 1 1 400px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">P/03 · web</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.01em">E-commerce Web Application</h3>
+<p style="margin: 0; color: #A9B3C2">A responsive, Amazon-style storefront with authentication, product search, a shopping cart and a checkout flow.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">React</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">JavaScript</span>
+</div>
+<a href="#projects" style="margin-top: auto; min-height: 44px; display: inline-flex; align-items: center; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; color: var(--accent)" hidden>[Add GitHub link]</a>
+</article>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 0">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 04 — skills, with receipts</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Click a skill. See where I used it.</h2>
+</div>
+<div role="tablist" aria-label="Skill categories" id="skill-tabs" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<div id="skill-grid" style="flex: 999 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px; align-content: flex-start"></div>
+<div id="skill-panel" class="kb-card" aria-live="polite" style="flex: 1 1 340px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 260px"></div>
+</div>
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+<section id="experience" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 0">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 05 — experience</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em">The commit history.</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 1px solid #2A3341; display: flex; flex-direction: column; gap: 48px">
+
+<li style="position: relative">
+<span class="kb-pulse" aria-hidden="true" style="position: absolute; left: -35px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: var(--accent)"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">HEAD · 2026 – now</div>
+<h3 style="margin: 4px 0 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">MSc Data Science &amp; AI</h3>
+<div style="color: #A9B3C2">Eindhoven University of Technology · Eindhoven, NL</div>
+</li>
+
+<li style="position: relative">
+<span aria-hidden="true" style="position: absolute; left: -35px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #07090D; border: 2px solid #8B96A8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B96A8">Sep 2024 – Apr 2026 · Chennai, India</div>
+<h3 style="margin: 4px 0 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Programmer Analyst · Cognizant</h3>
+<ul style="margin: 12px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; color: #C3CBD8; max-width: 760px">
+<li>Built Selenium test automation in C# to replace repetitive manual testing, <strong style="color: #E8ECF2">cutting manual effort by 65%</strong> and keeping sprints on time.</li>
+<li>Worked with clients, business analysts and developers in Agile sprints to clarify requirements, propose product improvements and deliver what the business needed.</li>
+<li>Optimized SQL queries and ran data cleansing, integrity checks and anomaly analysis on structured datasets in Oracle TOAD.</li>
+<li>Validated REST APIs with Postman, dug through application logs, and supported automated testing and defect tracking in Azure DevOps.</li>
+</ul>
+</li>
+
+<li style="position: relative">
+<span aria-hidden="true" style="position: absolute; left: -35px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #07090D; border: 2px solid #8B96A8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B96A8">Jul – Sep 2024 · 3 months</div>
+<h3 style="margin: 4px 0 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Intern · Cognizant</h3>
+<div style="color: #A9B3C2">3-month internship, right before joining full-time as Programmer Analyst.</div>
+</li>
+
+<li style="position: relative">
+<span aria-hidden="true" style="position: absolute; left: -35px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #07090D; border: 2px solid #8B96A8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B96A8">2020 – 2024 · Chennai, India</div>
+<h3 style="margin: 4px 0 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">BE Computer Science &amp; Engineering</h3>
+<div style="color: #A9B3C2">Easwari Engineering College (SRM Group) · CGPA 8.9/10</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Smart India Hackathon 2023 · college finalist</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">Chairperson · Kratos'23 symposium</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 1px solid #2A3341; color: #C3CBD8">2nd place · inter-college contest at SSN</span>
+</div>
+</li>
+
+<li style="position: relative">
+<span aria-hidden="true" style="position: absolute; left: -35px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #07090D; border: 2px solid #8B96A8; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B96A8">Aug – Sep 2022 · Chennai, India</div>
+<h3 style="margin: 4px 0 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Web Developer Intern · 4i Apps</h3>
+<div style="color: #A9B3C2">Built responsive web pages and reusable front-end components with React, JavaScript, HTML and CSS.</div>
+</li>
+
+</ol>
+</section>
+
+</main>
+
+<!-- CONTACT -->
+<footer id="contact" style="margin-top: 128px; border-top: 1px solid #1C2430; background: #0A0E14">
+<div style="max-width: 1160px; margin: 0 auto; padding: 112px 32px 40px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent)">// 06 — contact</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 7vw, 96px); line-height: 0.95; letter-spacing: -0.04em">Got a hard problem?<br><span style="color: var(--accent)">Let's talk.</span></h2>
+<p style="margin: 0; font-size: 18px; color: #A9B3C2; max-width: 600px">I'm looking for a Summer 2027 internship in software engineering or trading technology.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" class="kb-btn" data-copy-email style="min-height: 52px; padding: 0 24px; display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #07090D; border: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px"><span class="copy-label">Copy email</span></button>
+<a class="kb-btn" href="mailto:onlykhishore@gmail.com" style="min-height: 52px; padding: 0 24px; display: inline-flex; align-items: center; color: #E8ECF2; border: 1px solid #2A3341; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px">onlykhishore@gmail.com</a>
+<a class="kb-btn" href="https://www.linkedin.com/in/khishore-b-566168224" style="min-height: 52px; padding: 0 24px; display: inline-flex; align-items: center; color: #E8ECF2; border: 1px solid #2A3341; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px">LinkedIn</a>
+<a class="kb-btn" href="Khishore_B_CV.pdf" download style="min-height: 52px; padding: 0 24px; display: inline-flex; align-items: center; color: #E8ECF2; border: 1px solid #2A3341; text-decoration: none; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px; border-radius: 8px">Download CV</a>
+</div>
+</div>
+<form id="contact-form" class="kb-card" novalidate style="flex: 1 1 380px; min-width: 0; background: #0D1219; border: 1px solid #1C2430; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">new_message.txt</div>
+<div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="cf-org">Company or team <span style="color: #8B96A8">(optional)</span></label><input id="cf-org" name="org" type="text" autocomplete="organization"></div>
+<div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required></textarea></div>
+<div id="cf-error" role="alert" style="color: #FF8A3D; font-size: 14px; min-height: 0"></div>
+<button type="submit" class="kb-btn" style="min-height: 52px; border: none; border-radius: 8px; background: var(--accent); color: #07090D; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 14px">Send message</button>
+<div style="font-size: 12px; color: #8B96A8">Opens your email app with the message filled in.</div>
+</form>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 24px; border-top: 1px solid #1C2430; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B96A8">
+<span>© 2026 Khishore B</span>
+<span>Eindhoven, Netherlands · built to be tested</span>
+</div>
+</div>
+</footer>
+
+</div>
+<script src="app.js"></script>
+<script src="interactive.js"></script>
+</body>
+</html>
